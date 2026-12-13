@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/smishra0606/leetcode-mastery/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/smishra0606/leetcode-mastery/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/smishra0606/leetcode-mastery/tree/master/0151-reverse-words-in-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/smishra0606/leetcode-mastery/tree/master/1844-replace-all-digits-with-characters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/smishra0606/leetcode-mastery/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Stack
 |  |
